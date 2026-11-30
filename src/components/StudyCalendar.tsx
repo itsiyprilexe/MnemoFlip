@@ -85,7 +85,7 @@ export function StudyCalendar() {
         </View>
 
         <View style={styles.footer}>
-          <Ionicons name="calendar-outline" size={16} color={palette.green} 
+          <Ionicons name="calendar-outline" size={16} color={palette.green} />
           <Text style={styles.todayLabel}>{todayLabel}</Text>
           <Pressable accessibilityRole="button" accessibilityLabel="Go to current month" onPress={goToToday} style={styles.todayButton}>
             <Text style={styles.todayButtonText}>Today</Text>
