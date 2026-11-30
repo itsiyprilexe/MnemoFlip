@@ -13,9 +13,7 @@ type Props = { //gi lilist kun nano na information an need na ihatag sa "AppButt
   style?: ViewStyle; //type san style na gi tatanggap
 };
 
-//naghihimo ngan nag-e-export san "AppButton" component para magamit sa iba nga file. 
-// gikukuha niya an "title", "onPress", ngan "style" tikang sa props. 
-// an "Props" kinahanglan sumunod ini sa rules na needs sa igbaw.
+
 export function AppButton({ title, onPress, style }: Props) {
   return ( //nag e start ibalik or ipakita san component an button interface.
 
