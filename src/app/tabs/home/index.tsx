@@ -126,7 +126,7 @@ export default function HomeScreen() {
     // CARD BOTTOM: Flashcard count ngan Open deck
       <View style={styles.cardBottom}>
 
-    // Pagpakita han kadamu han flashcards
+    // Pagpakita san kadamu san flashcards
         <Text style={styles.note}>
           {deck.itemCount}
            {deck.itemCount === 1 ? 'flashcard' : 'flashcards'}
@@ -150,7 +150,7 @@ export default function HomeScreen() {
     </Pressable>)}
     
     // CONTINUE STUDYING BUTTON:
-        // Navigation ngadto ha Decks screen
+        // Navigation ngadto sa Decks screen
       <AppButton 
        title="Continue studying"
        onPress={() => router.navigate('/tabs/decks')} 
