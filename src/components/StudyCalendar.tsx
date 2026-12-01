@@ -101,9 +101,13 @@ export function StudyCalendar() {
                 {/* Text nga nakikita ha button */}
               <Text style={styles.todayButtonText}>Today</Text>
           </Pressable>
+
         </View>
+
       </View>
+
     </View>
+    
   );
 }
 
