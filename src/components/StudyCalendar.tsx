@@ -89,12 +89,21 @@ export function StudyCalendar() {
             </View>
           ))}
 
+         {/* DATES: Gintutuyok an kada petsa ha calendar */}
           {dates.map((day, index) => {
-            const validDate = day >= 1 && day <= daysInMonth;
-            const highlightToday = validDate && isToday(day);
-            const monthName = month.toLocaleDateString(undefined, { month: 'long' });
-            const dateLabel = `${monthName} ${day}, ${year}${highlightToday ? ', today' : ''}`;
 
+          // VALID DATE: Ginkikita kon an petsa aada ha sakto nga range han bulan
+            const validDate = day >= 1 && day <= daysInMonth;
+
+            // HIGHLIGHT TODAY: Ginkikita kon an petsa amo an yana nga adlaw
+              const highlightToday = validDate && isToday(day);
+
+           // MONTH NAME: Ginkukuha an ngaran han current month
+               const monthName = month.toLocaleDateString(undefined, { month: 'long' });
+
+            // DATE LABEL: Ginhihimo an kompleto nga label han petsa
+            const dateLabel = `${monthName} ${day}, ${year}${highlightToday ? ', today' : ''}`;
+            
             // RETURN: Ipinapakita an kada date ha calendar
             return (
               <View key={index} style={styles.cell}>
