@@ -39,22 +39,47 @@ export function StudyCalendar() {
       && year === today.getFullYear();
   }
 
+    // HEADER: Panguna nga parte han calendar
   return (
     <View style={styles.calendar}>
+
+  {/* HEADER: Nagpapakita han title ngan subtitle han calendar */}
       <View style={styles.header}>
+
         <View style={styles.headerText}>
+
           <Text style={styles.title}>{monthTitle}</Text>
-          <Text style={styles.subtitle}>Make a little space for learning.</Text>
-        </View>
-        <View style={styles.navigation}>
-          <Pressable accessibilityRole="button" accessibilityLabel="Previous month" onPress={() => changeMonth(-1)} style={styles.arrow}>
-            <Ionicons name="chevron-back" size={18} color="#fff" />
-          </Pressable>
-          <Pressable accessibilityRole="button" accessibilityLabel="Next month" onPress={() => changeMonth(1)} style={styles.arrow}>
-            <Ionicons name="chevron-forward" size={18} color="#fff" />
-          </Pressable>
-        </View>
+
+          <Text style={styles.subtitle}>Make a little space for learning.
+
+        </Text>
+
       </View>
+
+    <View style={styles.navigation}>
+          
+         {/* Previous Month: Para bumalik ha naglabay nga bulan */}
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel="Previous month"
+          onPress={() => changeMonth(-1)}
+          style={styles.arrow}
+        >
+          <Ionicons name="chevron-back" size={18} color="#fff" />
+        </Pressable>
+
+        {/* Next Month: Para kumadto ha sunod nga bulan */}
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel="Next month"
+          onPress={() => changeMonth(1)}
+          style={styles.arrow}
+        >
+          <Ionicons name="chevron-forward" size={18} color="#fff" />
+        </Pressable>
+
+      </View>
+    </View>
 
       <View style={styles.body}>
         <View style={styles.grid}>
@@ -107,7 +132,7 @@ export function StudyCalendar() {
       </View>
 
     </View>
-    
+
   );
 }
 
