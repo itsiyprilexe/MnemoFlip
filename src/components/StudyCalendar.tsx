@@ -84,11 +84,22 @@ export function StudyCalendar() {
           })}
         </View>
 
+          {/* FOOTER: Ipinapakita hini an current date ngan an Today button */}
         <View style={styles.footer}>
           <Ionicons name="calendar-outline" size={16} color={palette.green} />
+
+          {/* Ipinapakita an current date */}
           <Text style={styles.todayLabel}>{todayLabel}</Text>
-          <Pressable accessibilityRole="button" accessibilityLabel="Go to current month" onPress={goToToday} style={styles.todayButton}>
-            <Text style={styles.todayButtonText}>Today</Text>
+
+           {/* Button nga ginagamit para bumalik ha current month */}
+          <Pressable
+             accessibilityRole="button" 
+             accessibilityLabel="Go to current month" 
+             onPress={goToToday} 
+             style={styles.todayButton}>
+
+                {/* Text nga nakikita ha button */}
+              <Text style={styles.todayButtonText}>Today</Text>
           </Pressable>
         </View>
       </View>
