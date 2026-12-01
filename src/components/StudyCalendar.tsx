@@ -95,11 +95,17 @@ export function StudyCalendar() {
             const monthName = month.toLocaleDateString(undefined, { month: 'long' });
             const dateLabel = `${monthName} ${day}, ${year}${highlightToday ? ', today' : ''}`;
 
+            // RETURN: Ipinapakita an kada date ha calendar
             return (
               <View key={index} style={styles.cell}>
+
+                 {/* DATE: Kahon nga ginsusudlan han petsa */}
                 <View style={[styles.date, highlightToday && styles.today]}>
+
+                    {/* VALID DATE: Ipinapakita la an petsa kon valid ini */}
                   {validDate && (
-                    <Text accessibilityLabel={dateLabel} style={[styles.dateText, highlightToday && styles.todayText]}>
+                    <Text 
+                     accessibilityLabel={dateLabel} style={[styles.dateText, highlightToday && styles.todayText]}>
                       {day}
                     </Text>
                   )}
