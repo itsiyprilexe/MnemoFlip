@@ -13,10 +13,10 @@ export function StudyCalendar() {
   });
 
   const today = new Date();
-  const year = month.getFullYear();
-  const monthNumber = month.getMonth();
-  const firstDay = new Date(year, monthNumber, 1).getDay();
-  const daysInMonth = new Date(year, monthNumber + 1, 0).getDate();
+   const year = month.getFullYear();
+    const monthNumber = month.getMonth();
+     const firstDay = new Date(year, monthNumber, 1).getDay();
+      const daysInMonth = new Date(year, monthNumber + 1, 0).getDate();
 
   // Include blank cells before the first day so the dates line up with the weekdays.
   const totalCells = Math.ceil((firstDay + daysInMonth) / 7) * 7;
