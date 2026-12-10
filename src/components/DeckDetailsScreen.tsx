@@ -42,11 +42,11 @@ export default function DeckScreen() {
 
 const styles = StyleSheet.create({
 
-  deckHeader: { backgroundColor: palette.surface, borderWidth: 1, borderColor: palette.line, borderRadius: 20, padding: 18 },
-  deckHeaderTop: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start' },
-  deckCount: { backgroundColor: palette.greenLight, borderRadius: 20, paddingVertical: 7, paddingHorizontal: 10, flexDirection: 'row', alignItems: 'center', gap: 5 },
-  deckCountText: { color: palette.green, fontSize: 11, fontWeight: '700' },
-  deckDescription: { color: palette.muted, fontSize: 13, lineHeight: 19, marginTop: 7 },
+   deckHeader: { backgroundColor: palette.surface, borderWidth: 1, borderColor: palette.line, borderRadius: 20, padding: 18 },
+   deckHeaderTop: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start' },
+    deckCount: { backgroundColor: palette.greenLight, borderRadius: 20, paddingVertical: 7, paddingHorizontal: 10, flexDirection: 'row', alignItems: 'center', gap: 5 },
+     deckCountText: { color: palette.green, fontSize: 11, fontWeight: '700' },
+      deckDescription: { color: palette.muted, fontSize: 13, lineHeight: 19, marginTop: 7 },
 
   safeArea: {
     flex: 1,
