@@ -28,9 +28,65 @@ export function QuizCard({ quiz }: { quiz: Quiz }) {
   </View>;
 }
 const styles = StyleSheet.create({
-  card: { flexDirection: 'row', alignItems: 'center', backgroundColor: palette.surface, borderRadius: 17, borderWidth: 1, borderColor: palette.line, marginBottom: 10 },
-  main: { flex: 1, flexDirection: 'row', alignItems: 'center', padding: 13 },
-  icon: { width: 44, height: 44, borderRadius: 14, alignItems: 'center', justifyContent: 'center', backgroundColor: palette.greenLight, marginRight: 12 },
-  content: { flex: 1 }, title: { color: palette.ink, fontSize: 13, fontWeight: '700' }, description: { color: palette.muted, fontSize: 10, marginTop: 4 }, count: { color: palette.green, fontSize: 10, marginTop: 5 },
-  actions: { flexDirection: 'row', alignItems: 'center', paddingRight: 5 }, action: { minWidth: 42, minHeight: 48, alignItems: 'center', justifyContent: 'center' },
+  card: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: palette.surface,
+    borderRadius: 17,
+    borderWidth: 1,
+    borderColor: palette.line,
+    marginBottom: 10,
+  },
+
+  main: {
+    flex: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+    padding: 13,
+  },
+
+  icon: {
+    width: 44,
+    height: 44,
+    borderRadius: 14,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: palette.greenLight,
+    marginRight: 12,
+  },
+
+  content: {
+    flex: 1,
+  },
+
+  title: {
+    color: palette.ink,
+    fontSize: 13,
+    fontWeight: '700',
+  },
+
+  description: {
+    color: palette.muted,
+    fontSize: 10,
+    marginTop: 4,
+  },
+
+  count: {
+    color: palette.green,
+    fontSize: 10,
+    marginTop: 5,
+  },
+
+  actions: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingRight: 5,
+  },
+
+  action: {
+    minWidth: 42,
+    minHeight: 48,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
 });
