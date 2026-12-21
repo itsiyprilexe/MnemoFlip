@@ -74,11 +74,67 @@ export function FlashcardViewer({ items }: Props) {
 }
 
 const styles = StyleSheet.create({
-  viewport: { overflow: 'hidden' },
-  card: { minHeight: 220, backgroundColor: palette.surface, borderWidth: 1, borderColor: palette.line, borderRadius: 20, padding: 17, justifyContent: 'space-between' },
-  answerCard: { backgroundColor: '#315D48', borderColor: '#315D48' },
-  top: { flexDirection: 'row', justifyContent: 'space-between' }, label: { color: palette.muted, fontSize: 10, fontWeight: '700' },
-  content: { color: '#294638', fontSize: 20, fontWeight: '700', textAlign: 'center', paddingVertical: 26 }, lightText: { color: '#FFFFFF' }, lightLabel: { color: '#E0ECE1' },
-  hintRow: { flexDirection: 'row', alignItems: 'center', gap: 8 }, hint: { color: palette.green, fontSize: 11 },
-  swipeHint: { textAlign: 'center', color: palette.muted, fontSize: 11, marginTop: 12 },
+  viewport: {
+    overflow: 'hidden',
+  },
+
+  card: {
+    minHeight: 220,
+    backgroundColor: palette.surface,
+    borderWidth: 1,
+    borderColor: palette.line,
+    borderRadius: 20,
+    padding: 17,
+    justifyContent: 'space-between',
+  },
+
+  answerCard: {
+    backgroundColor: '#315D48',
+    borderColor: '#315D48',
+  },
+
+  top: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+  },
+
+  label: {
+    color: palette.muted,
+    fontSize: 10,
+    fontWeight: '700',
+  },
+
+  content: {
+    color: '#294638',
+    fontSize: 20,
+    fontWeight: '700',
+    textAlign: 'center',
+    paddingVertical: 26,
+  },
+
+  lightText: {
+    color: '#FFFFFF',
+  },
+
+  lightLabel: {
+    color: '#E0ECE1',
+  },
+
+  hintRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+  },
+
+  hint: {
+    color: palette.green,
+    fontSize: 11,
+  },
+
+  swipeHint: {
+    textAlign: 'center',
+    color: palette.muted,
+    fontSize: 11,
+    marginTop: 12,
+  },
 });
