@@ -11,8 +11,23 @@ export function confirmDelete(title: string, message: string, onConfirm: () => v
   ]);
 }
 
+// Function to display an error message when deleting an item fails
 export function showDeleteError(title: string, error: unknown) {
-  const message = error instanceof Error ? error.message : 'Please try again.';
-  if (Platform.OS === 'web') window.alert(`${title}\n\n${message}`);
-  else Alert.alert(title, message);
+
+  // Get the error message or use a default message
+  const message = error instanceof Error
+    ? error.message
+    : 'Please try again.';
+
+  // Check if the app is running on a web browser
+  if (Platform.OS === 'web') {
+
+    // Display an alert message on the web
+    window.alert(`${title}\n\n${message}`);
+
+  } else {
+
+    // Display an alert message on mobile devices
+    Alert.alert(title, message);
+  }
 }
