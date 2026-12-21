@@ -6,7 +6,7 @@ import { palette } from '../theme';
 const weekdays = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
 
 export function StudyCalendar() {
-  // Start by displaying the current month.
+  
   const [month, setMonth] = useState(() => {
     const today = new Date();
     return new Date(today.getFullYear(), today.getMonth(), 1);
@@ -18,7 +18,7 @@ export function StudyCalendar() {
      const firstDay = new Date(year, monthNumber, 1).getDay();
       const daysInMonth = new Date(year, monthNumber + 1, 0).getDate();
 
-  // Include blank cells before the first day so the dates line up with the weekdays.
+ 
   const totalCells = Math.ceil((firstDay + daysInMonth) / 7) * 7;
   const dates = Array.from({ length: totalCells }, (_, index) => index - firstDay + 1);
 
@@ -39,11 +39,11 @@ export function StudyCalendar() {
       && year === today.getFullYear();
   }
 
-    // HEADER: Panguna nga parte han calendar
+   
   return (
     <View style={styles.calendar}>
 
-  {/* HEADER: Nagpapakita han title ngan subtitle han calendar */}
+  {}
       <View style={styles.header}>
 
         <View style={styles.headerText}>
@@ -58,7 +58,7 @@ export function StudyCalendar() {
 
     <View style={styles.navigation}>
           
-         {/* Previous Month: Para bumalik ha naglabay nga bulan */}
+         {}
         <Pressable
           accessibilityRole="button"
           accessibilityLabel="Previous month"
@@ -68,7 +68,7 @@ export function StudyCalendar() {
           <Ionicons name="chevron-back" size={18} color="#fff" />
         </Pressable>
 
-        {/* Next Month: Para kumadto ha sunod nga bulan */}
+        {}
         <Pressable
           accessibilityRole="button"
           accessibilityLabel="Next month"
@@ -89,7 +89,7 @@ export function StudyCalendar() {
             </View>
           ))}
 
-         {/* DATES: Gintutuyok an kada petsa ha calendar */}
+         {}
           {dates.map((day, index) => {
 
           // VALID DATE: Ginkikita kon an petsa aada ha sakto nga range han bulan
