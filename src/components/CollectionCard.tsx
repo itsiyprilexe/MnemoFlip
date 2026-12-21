@@ -32,10 +32,73 @@ export function CollectionCard({ collection, index, showActions = false }: { col
   </View>;
 }
 const styles = StyleSheet.create({
-  card: { flexDirection: 'row', alignItems: 'center', backgroundColor: palette.surface, borderRadius: 17, borderWidth: 1, borderColor: palette.line, marginBottom: 9 },
-  main: { flex: 1, flexDirection: 'row', alignItems: 'center', padding: 12 },
-  icon: { width: 44, height: 44, borderRadius: 14, alignItems: 'center', justifyContent: 'center' },
-  text: { flex: 1, marginLeft: 12 }, title: { color: palette.ink, fontSize: 14, fontWeight: '700' }, detail: { color: palette.muted, fontSize: 10, marginTop: 4 },
-  count: { width: 29, height: 29, borderRadius: 10, backgroundColor: palette.background, alignItems: 'center', justifyContent: 'center' }, countText: { color: palette.muted, fontSize: 9, fontWeight: '700' },
-  actions: { flexDirection: 'row', alignItems: 'center', paddingRight: 5 }, action: { minWidth: 42, minHeight: 48, alignItems: 'center', justifyContent: 'center' },
+  card: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: palette.surface,
+    borderRadius: 17,
+    borderWidth: 1,
+    borderColor: palette.line,
+    marginBottom: 9,
+  },
+
+  main: {
+    flex: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+    padding: 12,
+  },
+
+  icon: {
+    width: 44,
+    height: 44,
+    borderRadius: 14,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+
+  text: {
+    flex: 1,
+    marginLeft: 12,
+  },
+
+  title: {
+    color: palette.ink,
+    fontSize: 14,
+    fontWeight: '700',
+  },
+
+  detail: {
+    color: palette.muted,
+    fontSize: 10,
+    marginTop: 4,
+  },
+
+  count: {
+    width: 29,
+    height: 29,
+    borderRadius: 10,
+    backgroundColor: palette.background,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+
+  countText: {
+    color: palette.muted,
+    fontSize: 9,
+    fontWeight: '700',
+  },
+
+  actions: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingRight: 5,
+  },
+
+  action: {
+    minWidth: 42,
+    minHeight: 48,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
 });
