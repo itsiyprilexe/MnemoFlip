@@ -1,3 +1,4 @@
+import { hasValidChoices } from '../quizAnswers';
 import {
   collection,
   doc,
@@ -68,15 +69,8 @@ export async function saveContent(
     ? data.choices.map(choice => choice.trim())
     : [];
 
-  if (data.type === 'multipleChoice') {
-    const hasFourChoices = choices.length === 4;
-    const hasEmptyChoice = choices.some(choice => !choice);
-    const uniqueChoices = new Set(choices.map(choice => choice.toLowerCase()));
-    const answerIsAChoice = choices.includes(answer);
-
-    if (!hasFourChoices || hasEmptyChoice || uniqueChoices.size !== 4 || !answerIsAChoice) {
-      throw new Error('Enter four different choices and select the correct answer.');
-    }
+  if (data.type === 'multipleChoice' && (choices.length !== 4 || !hasValidChoices(choices, answer))) {
+    throw new Error('Enter four different choices and select the correct answer.');
   }
 
   const parentRef = parent(uid, kind, parentId);
